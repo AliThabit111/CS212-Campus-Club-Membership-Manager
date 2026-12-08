@@ -21,7 +21,9 @@ It uses four data structures implemented **manually**, with no STL containers:
 | Yousef Mohamed Mohamed Elkady | 200069200 |
 | Ali Mohamed Thabit | 200066696 |
 
-Practical section: **[fill in]**
+Practical section: **7199** • Team number: **106**
+
+Project link: https://github.com/AliThabit111/CS212-Campus-Club-Membership-Manager
 
 ## Requirements
 
