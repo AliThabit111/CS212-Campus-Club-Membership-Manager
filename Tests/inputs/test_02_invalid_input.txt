@@ -1,0 +1,36 @@
+abc
+99
+-1
+
+7x
+1
+10
+Robotics Club
+0
+600
+ten
+5
+1
+10
+Duplicate Club
+5
+4
+123
+Ahmed Ali
+77
+1
+4
+124
+
+This name is definitely far too long for the field limit
+Mona
+10
+9
+1
+4
+124
+6
+abc
+999999999999
+124
+0

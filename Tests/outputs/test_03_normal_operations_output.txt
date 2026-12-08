@@ -1,0 +1,296 @@
+CS212 Data Structures - Project 106: Campus Club Membership Manager
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  [OK] Sample data loaded: 3 clubs, 6 members, 3 pending applications.
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  ------------------------------------------------------------------------------
+  Club ID Club Name                     Members   Capacity  State
+  ------------------------------------------------------------------------------
+  10      Robotics Club                 2         5         Open
+  20      Debate Club                   2         4         Open
+  30      Chess Club                    2         2         FULL
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  ------------------------------------------------------------------------------
+  ID         Name                            Club   Role        Status    
+  ------------------------------------------------------------------------------
+  2024015    Karim Adel                      10     Member      Active    
+  2024007    Laila Samir                     20     Officer     Active    
+  2024022    Hany Fouad                      20     Member      Active    
+  2024001    Mona Hassan                     10     President   Active    
+  2024010    Nour Ahmed                      30     Treasurer   Active    
+  2024030    Ziad Tarek                      30     Member      Suspended 
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Member ID to search:   Found in BST:
+  ------------------------------------------------------------------------------
+  ID         Name                            Club   Role        Status    
+  ------------------------------------------------------------------------------
+  2024007    Laila Samir                     20     Officer     Active    
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Member ID:   New name:   [OK] Name updated for member 2024007.
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Member ID:   New status (1=Active, 2=Suspended):   [OK] Status of member 2024030 changed: Suspended -> Active.
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Member ID:   Role (1=Member, 2=Officer, 3=Treasurer, 4=President):   [OK] Role of member 2024022 changed: Member -> Officer.
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Name or part of name:   ------------------------------------------------------------------------------
+  ID         Name                            Club   Role        Status    
+  ------------------------------------------------------------------------------
+  2024022    Hany Fouad                      20     Officer     Active    
+  2024001    Mona Hassan                     10     President   Active    
+  2 match(es) found by linear search.
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Name or part of name:   [!] No member name contains 'zzz'.
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Member ID to search:   Found in BST:
+  ------------------------------------------------------------------------------
+  ID         Name                            Club   Role        Status    
+  ------------------------------------------------------------------------------
+  2024007    Laila Samir Mostafa             20     Officer     Active    
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+  Clubs: 3 | Members (Linked List): 6 | BST nodes: 6 | BST height: 3
+  Pending applications (Queue): 3 / 10 | Changes in history (Stack): 3
+  [OK] List size == BST size == 6
+  [OK] Every list record is indexed by the BST (same address)
+  [OK] Club member counters match the stored records
+  RESULT: CONSISTENT
+
+=================== CAMPUS CLUB MEMBERSHIP MANAGER ===================
+ Clubs (Linked List)                Members (Linked List + BST)
+  1. Add club                        4. Add member directly
+  2. Remove club                     5. Remove member
+  3. List clubs                      6. Search member by ID (BST)
+                                     7. Search members by name
+ Applications (Queue)                8. Update member name
+ 15. Submit application              9. Change member status
+ 16. View pending applications      10. Change member role
+ 17. Approve next application       11. Change member ID
+ 18. Reject next application        12. Display members (list order)
+                                    13. BST traversals
+ History (Stack)                    14. Sorted report (Insertion Sort)
+ 19. View recent changes
+ 20. Undo last change               System
+                                    21. Statistics & consistency check
+                                    22. Load sample data
+  0. Exit
+======================================================================
+Choose an option (0-22): 
+Goodbye. All memory is released by the destructors.

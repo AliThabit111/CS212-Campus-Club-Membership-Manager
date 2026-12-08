@@ -1,0 +1,8 @@
+Course: CS212 - Data Structures
+Project Title: Campus Club Membership Manager (Project 106)
+Registered Practical Section: [FILL IN]
+Team ID / Number: [FILL IN if assigned]
+Student Name: Ali Mohamed Thabit
+Student University ID: 200066696
+Team Members: Abdelrahman Antar Mohamed Ali (200069048); Omar Mohamed Abdulghany (200069009); Sayed Radwan Elsayed (200069196); Yousef Mohamed Mohamed Elkady (200069200); Ali Mohamed Thabit (200066696)
+Project URL: https://[PASTE THE GITHUB REPOSITORY OR ONEDRIVE LINK HERE]

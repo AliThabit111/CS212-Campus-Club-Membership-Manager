@@ -1,0 +1,69 @@
+
+--- ActionStack ---
+[PASS] S1 new stack is empty
+[PASS] S2 pop on empty stack returns false (underflow)
+[PASS] S3 peek on empty stack returns false
+[PASS] S4 single element: push then peek returns it
+[PASS] S5 LIFO order: pops 3, 2, 1
+[PASS] S6 stack empty after popping all
+
+--- ApplicationQueue ---
+[PASS] Q1 new queue is empty
+[PASS] Q2 dequeue on empty queue returns false
+[PASS] Q3 front on empty queue returns false
+[PASS] Q4 queue full after capacity enqueues
+[PASS] Q5 enqueue on full queue returns false (overflow)
+[PASS] Q6 FIFO order: first two dequeued are 1 then 2
+[PASS] Q7 wrap-around: enqueue succeeds after dequeues
+[PASS] Q8 front is still application 3 after wrap-around
+[PASS] Q9 containsApplicant finds pending, ignores dequeued
+[PASS] Q10 containsClub
+[PASS] Q11 drain: all items come out, last is 12
+
+--- MemberList ---
+[PASS] L1 remove from empty list returns false
+[PASS] L2 find on empty list returns nullptr
+[PASS] L3 single node insert and find
+[PASS] L4 remove only node -> empty
+[PASS] L5 remove head
+[PASS] L6 remove tail
+[PASS] L7 tail updated correctly after tail removal
+[PASS] L8 remove nonexistent ID returns false
+[PASS] L9 remove middle node
+
+--- ClubList ---
+[PASS] C1 empty club list
+[PASS] C2 find club
+[PASS] C3 capacity: club full when count == capacity
+[PASS] C4 remove club
+
+--- MemberBST ---
+[PASS] B1 search on empty BST
+[PASS] B2 remove on empty BST returns false
+[PASS] B3 insert 8 keys, height 4
+[PASS] B4 duplicate key rejected
+[PASS] B5 BST points to the SAME record as the list
+[PASS] B6 update via list is visible through BST (no copy)
+[PASS] B7 delete LEAF node (20)
+[PASS] B8 delete node with ONE child (80 -> 90 moves up)
+[PASS] B9 delete node with ONE child (30 -> 40 moves up)
+[PASS] B10 delete node with TWO children (root 50, successor 60)
+[PASS] B11 delete nonexistent key returns false
+[PASS] B12 root-only BST
+[PASS] B13 delete root-only -> empty
+  Inorder after deletions (expect 40 60 70 90):
+  ------------------------------------------------------------------------------
+  ID         Name                            Club   Role        Status    
+  ------------------------------------------------------------------------------
+  40         M40                             10     Member      Active    
+  60         Renamed                         10     Member      Active    
+  70         M70                             10     Member      Active    
+  90         M90                             10     Member      Active    
+
+--- Insertion Sort ---
+[PASS] T1 sort empty array (0 comparisons)
+[PASS] T2 by name, case-insensitive and stable (Ali before ali)
+[PASS] T3 by club then name
+[PASS] T4 already sorted input: n-1 = 3 comparisons (best case O(n))
+
+==== Unit test summary: 47 passed, 0 failed ====
