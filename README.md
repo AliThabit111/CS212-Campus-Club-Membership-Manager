@@ -63,6 +63,8 @@ Code::Blocks / Dev-C++: open `club_manager.cpp`, enable C++11 in the compiler se
 
 ## Folders
 
+The whole program is one `.cpp` file, so there are no separate `.h` header files.
+
 ```
 Source_Code/club_manager.cpp     the complete program
 Report/                          project report (DOCX + PDF) and the program explanation in Arabic
