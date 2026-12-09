@@ -1,0 +1,192 @@
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 5
+No members.
+Total: 0
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 6
+Inorder:  
+Preorder: 
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 7
+No members.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 9
+No pending applications.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 10
+No pending applications.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 11
+No changes.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 12
+Nothing to undo.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 2
+ID: 5
+Not found.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 3
+ID: 5
+Not found.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 4
+ID: 5
+Not found.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 0
+Goodbye.

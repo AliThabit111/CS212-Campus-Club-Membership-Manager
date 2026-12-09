@@ -1,0 +1,24 @@
+abc
+99
+-1
+
+7x
+1
+x
+0
+1000000000
+999999999
+
+Max ID Student
+Robotics
+5
+1
+1
+999999999
+1
+1
+Min ID Student
+Chess
+2
+5
+0

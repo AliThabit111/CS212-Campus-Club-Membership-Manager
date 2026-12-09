@@ -1,0 +1,114 @@
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Application added. Pending: 1
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Role (1=Member, 2=Officer, 3=President): Member added.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 200 | Hoda | Art | Member | Active
+1=Approve, 2=Reject: Cannot approve: duplicate ID. Application stays in queue.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 200 | Hoda | Art | Member | Active
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 200 | Hoda | Art | Member | Active
+1=Approve, 2=Reject: Rejected.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: No pending applications.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: Goodbye.

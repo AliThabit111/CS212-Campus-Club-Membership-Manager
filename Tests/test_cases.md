@@ -1,94 +1,54 @@
 # Test Cases – Campus Club Membership Manager
 
-All tests below were **actually executed** on Linux with g++ 13.3 (`-std=c++11 -Wall -Wextra -pedantic`), and every run was also checked with Valgrind (`--leak-check=full`): **0 memory leaks and 0 invalid memory accesses** in all 12 runs.
+Every test below was **actually run** with g++ 13.3 (`-std=c++11 -Wall -Wextra -pedantic`, no warnings) on Linux. Each run was also checked with Valgrind (`--leak-check=full`): **0 memory leaks and 0 memory errors in all 8 runs.**
 
-- Input files: `Tests/inputs/` (one input line = one keyboard entry)
-- Raw program output: `Tests/outputs/`
-- Console transcripts with the typed input shown: `Tests/transcripts/`
-
-> If you re-run a test on another machine and get a different result, update the "Actual" and "Outcome" columns. Do not copy these results without running them.
+- `inputs/`: the exact keyboard input for each test (one line = one entry)
+- `outputs/`: the program's raw output
+- `transcripts/`: console sessions with the typed input shown
 
 ## How to reproduce
 
 ```bash
 cd Source_Code
-g++ -std=c++11 -Wall -Wextra -pedantic *.cpp -o club_manager
-./club_manager < ../Tests/inputs/test_05_undo.txt          # Windows: club_manager.exe < ..\Tests\inputs\test_05_undo.txt
+g++ -std=c++11 -Wall club_manager.cpp -o club_manager
+./club_manager < ../Tests/inputs/test_05_stack_undo.txt
 ```
 
-Unit tests (each data structure on its own):
+On Windows: `club_manager.exe < ..\Tests\inputs\test_05_stack_undo.txt`
+On Linux/macOS: `bash Tests/run_all_tests.sh` runs all tests.
 
-```bash
-cd Tests
-g++ -std=c++11 -Wall unit_tests.cpp ../Source_Code/Records.cpp ../Source_Code/MemberList.cpp ../Source_Code/ClubList.cpp ../Source_Code/MemberBST.cpp ../Source_Code/ApplicationQueue.cpp ../Source_Code/ActionStack.cpp ../Source_Code/Sorting.cpp -o unit_tests
-./unit_tests
-```
+## Results
 
-On Linux/macOS, `bash Tests/run_all_tests.sh` builds and runs everything.
-
----
-
-## Part A – Unit tests (`Tests/unit_tests.cpp`) – 47 checks, 47 PASS
-
-| Group | Checks | What is verified | Result |
-|---|---|---|---|
-| Stack (S1–S6) | 6 | empty state, pop/peek on empty (underflow), single element, LIFO order 3-2-1 | 6/6 PASS |
-| Queue (Q1–Q11) | 11 | empty state, dequeue/front on empty, full at 10, enqueue on full refused, FIFO order, circular wrap-around, containsApplicant/containsClub, drain | 11/11 PASS |
-| Member list (L1–L9) | 9 | remove/find on empty, single node, remove head, remove tail (tail pointer updated), remove middle, nonexistent ID | 9/9 PASS |
-| Club list (C1–C4) | 4 | empty list, find, full-capacity flag, remove | 4/4 PASS |
-| BST (B1–B13) | 13 | empty search/remove, insert 8 keys (height 4), duplicate key refused, BST points to the same record as the list, **delete leaf (20)**, **delete one-child nodes (80, 30)**, **delete two-children root (50)**, nonexistent key, root-only tree | 13/13 PASS |
-| Insertion sort (T1–T4) | 4 | empty array, by name (case-insensitive, stable), by club then name, already-sorted input uses n−1 comparisons | 4/4 PASS |
-
-Evidence: `Tests/outputs/unit_tests_output.txt`, `Screenshots/18_unit_tests.png`.
-
----
-
-## Part B – Application tests through the menu
-
-| TC | Category | Input (file / steps) | Expected result | Actual result | Outcome |
+| TC | Category | Steps | Expected | Actual | Outcome |
 |---|---|---|---|---|---|
-| TC01 | Empty structures | `test_01_empty_states.txt`: list clubs, list members, traversals, search 5, view queue, approve, reject, history, undo, sort, remove 5, check | Every operation prints a safe message, nothing crashes, check says CONSISTENT | "(No clubs registered.)", "(BST is empty.)", "Member 5 not found.", "No pending applications.", "Nothing to undo (history stack is empty).", "(No members to sort.)", "RESULT: CONSISTENT" | PASS |
-| TC02-a | Invalid menu input | `abc`, `99`, `-1`, empty line, `7x` | Each refused with a message, menu shown again | "Invalid input" or "Out of range 0–22" for all five | PASS |
-| TC02-b | Invalid range | capacity `0`, `600`, `ten`, then `5` | Asked again until a valid value | Three refusals, then "Club 10 (Robotics Club) added." | PASS |
-| TC02-c | Duplicate club ID | add club 10 again | Refused | "Club ID 10 already exists (duplicate ID)." | PASS |
-| TC02-d | Nonexistent key | add member to club 77 | Refused, nothing stored | "Club 77 not found." | PASS |
-| TC02-e | Empty / too-long name, bad role | name empty, 56-char name, role `9` | Asked again each time, then member added | "cannot be empty", "Too long: maximum 40", "between 1 and 4", then "Member 124 (Mona) added" | PASS |
-| TC02-f | Duplicate member ID | add member 124 again | Refused right after the ID is typed | "Member ID 124 already exists (duplicate ID)." | PASS |
-| TC02-g | Non-numeric / too-long number | search `abc`, `999999999999`, then `124` | Two refusals, then found | Two "Invalid input" messages, then member 124 shown | PASS |
-| TC03 | Normal operation | `test_03_normal_operations.txt`: load sample data, list, search 2024007, rename, status, role, name search "an", "zzz" | Changes visible in search; 2 name matches; check CONSISTENT; 3 history entries | Name "Laila Samir Mostafa" shown by BST search; status Suspended→Active; role Member→Officer; 2 matches; "zzz" not found; CONSISTENT; history 3 | PASS |
-| TC04-a | Queue FIFO / approve | `test_04_queue_workflow.txt`: view queue, approve | First application (#1, Salma) is approved first, queue shrinks to 2 | "#1 (ID 2024040) approved"; queue front becomes #2 | PASS |
-| TC04-b | Approval blocked | approve #2 for full Chess Club | Refused and **not dequeued** | "club 30 is full … stays at the front of the queue (not dequeued)"; queue still shows #2 at front, 2/10 | PASS |
-| TC04-c | Reject | reject, then approve | #2 removed; #3 approved | "#2 … rejected"; "#3 (ID 2024045) approved" | PASS |
-| TC04-d | Application validation | apply with existing member ID, with already-pending ID, with club 99 | All refused | "already a member", "already has a pending application", "Club 99 not found." | PASS |
-| TC04-e | Integration | list members, history, check | Approved members in list + BST, 2 ADD entries marked [approved application], CONSISTENT | 8 members, BST nodes 8, history shows #2 and #1, CONSISTENT | PASS |
-| TC05-a | ID change | change 2024015 → 2024099, search both | Old ID not found, new ID found (BST re-indexed) | "2024015 not found", 2024099 found | PASS |
-| TC05-b | Undo (LIFO) | role, status, remove 2024001, then 4 × undo | Undone in order: remove → status → role → ID | #4, #3, #2, #1 undone in that order; Mona restored as President/Active; 2024015 found again, 2024099 not found | PASS |
-| TC05-c | Undo on empty stack | 5th undo | Safe message | "Nothing to undo (history stack is empty)." | PASS |
-| TC05-d | Consistency after undo | check | 6 members, BST 6, CONSISTENT | "List size == BST size == 6", CONSISTENT | PASS |
-| TC06-a | BST traversals | add 50,30,70,20,40,60,80,90; traversals | In: 20…90; Pre: 50 30 20 40 70 60 80 90; Post: 20 40 30 60 90 80 70 50 | Same as expected | PASS |
-| TC06-b | BST delete leaf | remove 20 | removed | "Member 20 … removed." | PASS |
-| TC06-c | BST delete one child | remove 80 (child 90) | 90 moves up | removed; 90 still found in traversals | PASS |
-| TC06-d | BST delete two children | remove root 50 | Successor 60 becomes root | Pre-order starts with 60: 60 30 40 70 90 | PASS |
-| TC06-e | Delete nonexistent | remove 50 again | Refused | "Member 50 not found." | PASS |
-| TC07 | Full capacity (fixed array) | `test_07_queue_full.txt`: 11 applications | 10 accepted, 11th refused | Applications #1–#10 accepted; 11th: "Application queue is full (10 pending)"; view shows 10/10 | PASS |
-| TC08 | Sorting algorithm | `test_08_sorting.txt`: sort by name, by club then name, invalid choice 3 then 1 | Correct order, comparisons shown, invalid choice refused | By name: Hany, Karim, Laila, Mona, Nour, Ziad (6 comparisons, worst 15); by club: 10,10,20,20,30,30 (8 comparisons); `3` refused | PASS |
-| TC09-a | Undo that is no longer possible | add member to club 40, remove member, remove club 40, undo | Undo refused with reason, no data changed | "not possible: club 40 no longer exists … no data was changed." | PASS |
-| TC09-b | Undo of an approval | submit, approve, undo | Member removed from list and BST; application not returned to the queue | "member 7 removed from list and BST. (The application is NOT returned to the queue.)"; queue empty; CONSISTENT | PASS |
-| TC10-a | Boundary: capacity 1 | club capacity 1, add 2 members | 2nd refused | "Club 1 is full (1 members)." | PASS |
-| TC10-b | Boundary: max values | club 9999, capacity 500, member ID 999999999 | Accepted | Added | PASS |
-| TC10-c | Boundary: over max | member ID 1000000000 | Refused | "between 1 and 999999999" | PASS |
-| TC10-d | Single element | remove first member, remove club, check | BST height 1 with one member, CONSISTENT | "BST nodes: 1 \| BST height: 1", CONSISTENT | PASS |
-| TC11 | Input ends during an operation | `test_11_eof.txt` (input stops after member ID) | Program exits safely, no crash or leak | "Input ended. Exiting safely."; Valgrind clean | PASS |
-
-## Part C – Memory checks
-
-| Check | Command | Result |
-|---|---|---|
-| Leaks / invalid access, unit tests | `valgrind --leak-check=full ./unit_tests` | 0 errors, 0 leaks |
-| Leaks / invalid access, TC01–TC11 | `valgrind --leak-check=full ./club_manager < inputs/<file>` | 0 errors, 0 leaks in all 11 runs |
+| TC01 | Empty structures | Options 5, 6, 7, 9, 10, 11, 12, then remove / search / update ID 5 | Safe message, no crash | "No members.", empty traversals, "No pending applications.", "No changes.", "Nothing to undo.", "Not found." | PASS |
+| TC02-a | Invalid menu input | `abc`, `99`, `-1`, empty line, `7x` | Refused, menu asks again | "Invalid input (0-12)." five times | PASS |
+| TC02-b | Invalid ID | `x`, `0`, `1000000000` | Refused | "Invalid input (1-999999999)." three times | PASS |
+| TC02-c | Empty name, invalid role | Empty name, role `5` | Asked again | "This field cannot be empty.", "Invalid input (1-3)." | PASS |
+| TC02-d | Boundary IDs | IDs 999999999 and 1 | Accepted | Both members added and shown | PASS |
+| TC02-e | Duplicate ID | Add 999999999 again | Refused | "Error: duplicate ID." | PASS |
+| TC03-a | Linked List insert / traversal | Add 50, 30, 70, 20, 60, 80; option 5 | 6 members shown, newest first (insertion at head) | 80, 60, 20, 70, 30, 50; Total 6 | PASS |
+| TC03-b | BST traversals | Option 6 | Inorder 20 30 50 60 70 80; Preorder 50 30 20 70 60 80 | Same | PASS |
+| TC03-c | BST search | Search 30, search 99 | 30 found, 99 not found | Same | PASS |
+| TC03-d | BST delete: leaf | Remove 80 | Preorder 50 30 20 70 60 | Same | PASS |
+| TC03-e | BST delete: one child | Remove 30 (only child 20) | Preorder 50 20 70 60 | Same | PASS |
+| TC03-f | BST delete: two children | Remove root 50 | Successor 60 becomes root: preorder 60 20 70 | Same | PASS |
+| TC03-g | Delete missing ID | Remove 50 again | "Not found." | Same; list shows 3 members | PASS |
+| TC04-a | Queue enqueue | 5 applications (100–104) | Pending 1 … 5 | Same | PASS |
+| TC04-b | Queue duplicate check | Apply with member ID 20 | Refused | "Error: duplicate ID." | PASS |
+| TC04-c | Queue full | 6th application (105) | Refused | "Error: queue is full." | PASS |
+| TC04-d | FIFO + integration | Approve front, then reject next | 100 approved (joins list, BST, stack); 101 rejected; 102 becomes front | Same; history shows "ADD member 100" | PASS |
+| TC05-a | Stack push | Add 50, 30; update 30 (President, Suspended); remove 50; option 11 | History top to bottom: REMOVE 50, UPDATE 30, ADD 30, ADD 50 | Same | PASS |
+| TC05-b | Undo remove | Undo; search 50 | 50 restored | "50 \| Ali \| Robotics \| Member \| Active" | PASS |
+| TC05-c | Undo update | Undo; search 30 | Back to Officer / Active | Same | PASS |
+| TC05-d | Undo add | Undo twice | Both members removed | "No members." | PASS |
+| TC05-e | Undo on empty stack | Undo; option 11 | Safe message | "Nothing to undo.", "No changes." | PASS |
+| TC06 | Insertion sort | Names sara, Ziad, Mona, Ahmed, Karim; option 7 | Sorted by name | Ahmed, Karim, Mona, Ziad, sara (lowercase sorts after uppercase: string comparison is case-sensitive) | PASS |
+| TC07 | Approval blocked | Apply with ID 200, then add member 200 directly, approve | Approval refused, application **not dequeued**; then rejected | "Cannot approve: duplicate ID. Application stays in queue."; queue still shows 200; after reject: "No pending applications." | PASS |
+| TC08 | Input ends mid-operation | Input stops after the name | Program exits without crash or leak | Exits normally; Valgrind clean | PASS |
 
 ## Not tested
 
 | Item | Reason |
 |---|---|
-| Compilation with MinGW / Dev-C++ / Code::Blocks on Windows | Not available in our test environment. The code uses only standard C++11, so it is expected to work, but each team member should compile it on their own machine before the discussion and record the result here. |
+| Compiling on Windows (MinGW, Code::Blocks, Dev-C++) | Not available in our test environment. Each member should compile on their own machine before the discussion and update this row. |

@@ -1,0 +1,251 @@
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Role (1=Member, 2=Officer, 3=President): Member added.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Application added. Pending: 1
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Error: duplicate ID.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Application added. Pending: 2
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Application added. Pending: 3
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Application added. Pending: 4
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: Application added. Pending: 5
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Error: queue is full.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 100 | Nour | Robotics | Member | Active
+101 | Mona | Debate | Member | Active
+102 | Karim | Chess | Member | Active
+103 | Laila | Art | Member | Active
+104 | Hany | Chess | Member | Active
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 100 | Nour | Robotics | Member | Active
+1=Approve, 2=Reject: Approved.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 101 | Mona | Debate | Member | Active
+1=Approve, 2=Reject: Rejected.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 102 | Karim | Chess | Member | Active
+103 | Laila | Art | Member | Active
+104 | Hany | Chess | Member | Active
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 100 | Nour | Robotics | Member | Active
+20 | Yousef | Robotics | President | Active
+Total: 2
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ADD member 100
+ADD member 20
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: Goodbye.

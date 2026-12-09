@@ -1,0 +1,16 @@
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: ID: Name: Club: 

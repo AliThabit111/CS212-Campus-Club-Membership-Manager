@@ -1,0 +1,116 @@
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: abc
+Invalid input (0-12).
+Choice: 99
+Invalid input (0-12).
+Choice: -1
+Invalid input (0-12).
+Choice: 
+Invalid input (0-12).
+Choice: 7x
+Invalid input (0-12).
+Choice: 1
+ID: x
+Invalid input (1-999999999).
+ID: 0
+Invalid input (1-999999999).
+ID: 1000000000
+Invalid input (1-999999999).
+ID: 999999999
+Name: 
+This field cannot be empty.
+Name: Max ID Student
+Club: Robotics
+Role (1=Member, 2=Officer, 3=President): 5
+Invalid input (1-3).
+Role (1=Member, 2=Officer, 3=President): 1
+Member added.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 1
+ID: 999999999
+Error: duplicate ID.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 1
+ID: 1
+Name: Min ID Student
+Club: Chess
+Role (1=Member, 2=Officer, 3=President): 2
+Member added.
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 5
+1 | Min ID Student | Chess | Officer | Active
+999999999 | Max ID Student | Robotics | Member | Active
+Total: 2
+
+=== Campus Club Membership Manager ===
+1. Add member
+2. Remove member
+3. Search by ID (BST)
+4. Update role / status
+5. Show members (Linked List)
+6. Show BST traversals
+7. Show sorted by name (Insertion Sort)
+8. Submit application (Queue)
+9. Show applications
+10. Process next application
+11. Show recent changes (Stack)
+12. Undo last change
+0. Exit
+Choice: 0
+Goodbye.
