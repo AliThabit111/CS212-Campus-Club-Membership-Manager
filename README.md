@@ -10,6 +10,8 @@ A menu-driven C++ console program that manages club members. It uses four data s
 | Stack (linked) | `ActionStack` | Recent changes, used for Undo |
 | Insertion sort | `insertionSort` | Members sorted by name |
 
+Misr University for Science and Technology (MUST) – Faculty of Information Technology
+
 ## Team (Practical Section 7199, Team 106)
 
 | Name | University ID |
