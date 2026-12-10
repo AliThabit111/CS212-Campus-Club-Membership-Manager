@@ -81,4 +81,4 @@ Submission_Text_Files/           one .txt file per student
 
 ## Academic integrity
 
-This project was prepared with the help of an AI assistant (Claude, by Anthropic). The team reviewed and tested all of it and can explain every part.
+This project was prepared with the help of an AI assistant. The team reviewed and tested all of it and can explain every part.
