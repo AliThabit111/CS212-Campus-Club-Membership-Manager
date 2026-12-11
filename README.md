@@ -22,7 +22,7 @@ Misr University for Science and Technology (MUST) – Faculty of Information Tec
 | Yousef Mohamed Mohamed Elkady | 200069200 |
 | Ali Mohamed Thabit | 200066696 |
 
-Project link: https://github.com/AliThabit111/CS212-Campus-Club-Membership-Manager
+Project link: https://github.com/omar-abdelghani/CS212-Campus-Club-Membership-Manager
 
 ## Compile and run
 

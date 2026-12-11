@@ -5,4 +5,4 @@ Team ID / Number: 106
 Student Name: Abdelrahman Antar Mohamed Ali
 Student University ID: 200069048
 Team Members: Abdelrahman Antar Mohamed Ali (200069048); Omar Mohamed Abdulghany (200069009); Sayed Radwan Elsayed (200069196); Yousef Mohamed Mohamed Elkady (200069200); Ali Mohamed Thabit (200066696)
-Project URL: https://github.com/AliThabit111/CS212-Campus-Club-Membership-Manager
+Project URL: https://github.com/omar-abdelghani/CS212-Campus-Club-Membership-Manager
